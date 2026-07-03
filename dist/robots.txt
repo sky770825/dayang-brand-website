@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# 阻擋常見垃圾爬蟲
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+# Sitemap
+Sitemap: https://dayang.example.com/sitemap.xml
